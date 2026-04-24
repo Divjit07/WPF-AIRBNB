@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Divjit Singh - Resume</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+      color: #1a1a1a;
+      line-height: 1.5;
+      background: #f0f0f0;
+    }
+
+    .page {
+      max-width: 8.5in;
+      margin: 0.5in auto;
+      background: #fff;
+      padding: 0.55in 0.65in;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.08);
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page {
+        margin: 0;
+        padding: 0.45in 0.55in;
+        box-shadow: none;
+        max-width: 100%;
+      }
+    }
+
+    /* ---- HEADER ---- */
+    .header {
+      text-align: center;
+      margin-bottom: 18px;
+      padding-bottom: 14px;
+      border-bottom: 2px solid #1a1a1a;
+    }
+
+    .header h1 {
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+    }
+
+    .contact-row {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px 20px;
+      font-size: 12.5px;
+      color: #333;
+    }
+
+    .contact-row a {
+      color: #333;
+      text-decoration: none;
+    }
+
+    .contact-row a:hover {
+      text-decoration: underline;
+    }
+
+    .separator {
+      color: #999;
+    }
+
+    /* ---- SECTIONS ---- */
+    .section {
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+      color: #1a1a1a;
+      border-bottom: 1.5px solid #1a1a1a;
+      padding-bottom: 3px;
+      margin-bottom: 10px;
+    }
+
+    /* ---- SUMMARY ---- */
+    .summary p {
+      font-size: 12.5px;
+      color: #333;
+    }
+
+    /* ---- SKILLS ---- */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      row-gap: 5px;
+      font-size: 12.5px;
+    }
+
+    .skill-category {
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .skill-items {
+      color: #333;
+    }
+
+    /* ---- EXPERIENCE / EDUCATION / PROJECTS ---- */
+    .entry {
+      margin-bottom: 12px;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+
+    .entry-title {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .entry-date {
+      font-size: 12px;
+      color: #555;
+      white-space: nowrap;
+    }
+
+    .entry-subtitle {
+      font-size: 12.5px;
+      color: #444;
+      font-style: italic;
+      margin-bottom: 4px;
+    }
+
+    .entry-bullets {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .entry-bullets li {
+      font-size: 12.5px;
+      color: #333;
+      padding-left: 14px;
+      position: relative;
+      margin-bottom: 2px;
+    }
+
+    .entry-bullets li::before {
+      content: "\2022";
+      position: absolute;
+      left: 0;
+      color: #555;
+    }
+
+    .tech-tag {
+      font-size: 11px;
+      font-weight: 500;
+      color: #555;
+      margin-top: 3px;
+    }
+
+    /* ---- COURSEWORK ---- */
+    .coursework-list {
+      font-size: 12.5px;
+      color: #333;
+      columns: 2;
+      column-gap: 30px;
+    }
+
+    .coursework-list li {
+      margin-bottom: 1px;
+      list-style: none;
+      padding-left: 14px;
+      position: relative;
+    }
+
+    .coursework-list li::before {
+      content: "\2022";
+      position: absolute;
+      left: 0;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <!-- HEADER -->
+    <div class="header">
+      <h1>Divjit Singh</h1>
+      <div class="contact-row">
+        <span>Toronto, ON, Canada</span>
+        <span class="separator">|</span>
+        <a href="mailto:your.email@example.com">your.email@example.com</a>
+        <span class="separator">|</span>
+        <span>(XXX) XXX-XXXX</span>
+        <span class="separator">|</span>
+        <a href="https://linkedin.com/in/divjit-singh" target="_blank">linkedin.com/in/divjit-singh</a>
+        <span class="separator">|</span>
+        <a href="https://github.com/divjitsingh" target="_blank">github.com/divjitsingh</a>
+      </div>
+    </div>
+
+    <!-- SUMMARY -->
+    <div class="section summary">
+      <div class="section-title">Professional Summary</div>
+      <p>
+        Recent Information Technology graduate from Humber Polytechnic (GPA: 79.7) with hands-on experience building full-stack web applications using Node.js, Express, MongoDB, and Java. Strong foundation in database management, machine learning, and modern web frameworks. Seeking an entry-level software development role to apply technical skills and contribute to innovative solutions.
+      </p>
+    </div>
+
+    <!-- TECHNICAL SKILLS -->
+    <div class="section">
+      <div class="section-title">Technical Skills</div>
+      <div class="skills-grid">
+        <span class="skill-category">Languages</span>
+        <span class="skill-items">Java, JavaScript (ES6+), Python, SQL, PL/SQL, PHP, XML</span>
+
+        <span class="skill-category">Frontend</span>
+        <span class="skill-items">HTML5, CSS3, Handlebars (HBS), Responsive Design</span>
+
+        <span class="skill-category">Backend</span>
+        <span class="skill-items">Node.js, Express.js, REST APIs, MVC Architecture</span>
+
+        <span class="skill-category">Databases</span>
+        <span class="skill-items">MongoDB, Mongoose, Oracle (PL/SQL), SQL Server, MySQL</span>
+
+        <span class="skill-category">Data &amp; ML</span>
+        <span class="skill-items">Machine Learning, Deep Learning, Big Data, Data Analytics, Business Intelligence</span>
+
+        <span class="skill-category">Tools</span>
+        <span class="skill-items">Git, GitHub, Vercel, MongoDB Atlas, VS Code, npm</span>
+
+        <span class="skill-category">Concepts</span>
+        <span class="skill-items">Agile, SDLC, CRUD Operations, Pagination, Data Modeling, Process Modeling</span>
+      </div>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="section">
+      <div class="section-title">Projects</div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Airbnb Neo &mdash; Full-Stack Listing Management App</span>
+          <span class="entry-date">2025</span>
+        </div>
+        <ul class="entry-bullets">
+          <li>Designed and developed a full-stack CRUD web application for managing Airbnb-style listings with search, filtering, and pagination</li>
+          <li>Built RESTful API endpoints with Express.js and Mongoose for seamless data operations against MongoDB Atlas</li>
+          <li>Implemented server-side rendering using Handlebars (HBS) templating engine with layouts and partials</li>
+          <li>Added a custom Favorites system allowing users to bookmark listings with session-based storage</li>
+          <li>Deployed the application on Vercel with environment-based configuration management</li>
+        </ul>
+        <div class="tech-tag">Tech: Node.js, Express.js, MongoDB, Mongoose, Handlebars, CSS, Vercel</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Machine Learning Classification Project</span>
+          <span class="entry-date">2025</span>
+        </div>
+        <ul class="entry-bullets">
+          <li>Applied supervised learning algorithms to classify and predict outcomes on real-world datasets</li>
+          <li>Performed data preprocessing, feature engineering, and model evaluation using Python libraries</li>
+          <li>Compared model accuracy across multiple algorithms and documented findings</li>
+        </ul>
+        <div class="tech-tag">Tech: Python, scikit-learn, pandas, NumPy, Jupyter Notebook</div>
+      </div>
+
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Web Application Development with PHP</span>
+          <span class="entry-date">2025</span>
+        </div>
+        <ul class="entry-bullets">
+          <li>Built a dynamic web application using PHP with MySQL backend for data persistence</li>
+          <li>Implemented user authentication, form validation, and secure database queries</li>
+          <li>Designed responsive UI following modern web design principles</li>
+        </ul>
+        <div class="tech-tag">Tech: PHP, MySQL, HTML, CSS, JavaScript</div>
+      </div>
+
+      <!-- PLACEHOLDER: Add more projects here -->
+      <!--
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Project Name</span>
+          <span class="entry-date">Year</span>
+        </div>
+        <ul class="entry-bullets">
+          <li>Description of what you built</li>
+          <li>Technical details and impact</li>
+        </ul>
+        <div class="tech-tag">Tech: list, of, technologies</div>
+      </div>
+      -->
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="section">
+      <div class="section-title">Education</div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Humber Polytechnic &mdash; Toronto, ON</span>
+          <span class="entry-date">Sep 2024 &ndash; Apr 2026</span>
+        </div>
+        <div class="entry-subtitle">Graduate Certificate in Information Technology Solutions</div>
+        <ul class="entry-bullets">
+          <li>Cumulative GPA: 79.7 / 100</li>
+          <li>Completed 30+ courses covering software development, databases, data analytics, machine learning, and web technologies</li>
+        </ul>
+      </div>
+
+      <!-- PLACEHOLDER: Add your bachelor's degree or previous education here -->
+      <!--
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">University Name &mdash; City, Country</span>
+          <span class="entry-date">Year &ndash; Year</span>
+        </div>
+        <div class="entry-subtitle">Bachelor of _____ in _____</div>
+      </div>
+      -->
+    </div>
+
+    <!-- WORK EXPERIENCE -->
+    <div class="section">
+      <div class="section-title">Work Experience</div>
+
+      <!-- PLACEHOLDER: Replace with your actual work experience -->
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">[Your Job Title] &mdash; [Company Name]</span>
+          <span class="entry-date">[Start Date] &ndash; [End Date]</span>
+        </div>
+        <div class="entry-subtitle">[City, Province/State]</div>
+        <ul class="entry-bullets">
+          <li>[Describe a key responsibility or achievement — use action verbs: Developed, Implemented, Managed, etc.]</li>
+          <li>[Another accomplishment — quantify impact when possible: "Reduced processing time by 30%"]</li>
+          <li>[Third point about what you did and the technologies you used]</li>
+        </ul>
+      </div>
+      <!--
+        Add more work entries by copying the block above.
+        Even part-time, retail, or non-IT jobs count — they show work ethic and transferable skills.
+      -->
+    </div>
+
+    <!-- RELEVANT COURSEWORK -->
+    <div class="section">
+      <div class="section-title">Relevant Coursework</div>
+      <ul class="coursework-list">
+        <li>Java Programming 1 &amp; Advanced Java</li>
+        <li>Web Programming &amp; Design</li>
+        <li>Web Programming &amp; Frameworks</li>
+        <li>Machine Learning</li>
+        <li>Deep Learning</li>
+        <li>Big Data 1 &amp; 2</li>
+        <li>SQL Server Administration</li>
+        <li>Oracle DB using PL/SQL</li>
+        <li>SQL Server Database Development</li>
+        <li>Data Modeling &amp; Reporting with SQL</li>
+        <li>Fundamentals of Data Analytics</li>
+        <li>Business Intelligence</li>
+        <li>Advanced Operating Systems</li>
+        <li>Project Management</li>
+        <li>Requirements Analysis &amp; Process Modeling</li>
+        <li>Web App Development using PHP</li>
+      </ul>
+    </div>
+
+    <!-- CERTIFICATIONS (if any) -->
+    <!--
+    <div class="section">
+      <div class="section-title">Certifications</div>
+      <div class="entry">
+        <div class="entry-header">
+          <span class="entry-title">Certification Name</span>
+          <span class="entry-date">Date</span>
+        </div>
+        <div class="entry-subtitle">Issuing Organization</div>
+      </div>
+    </div>
+    -->
+
+  </div>
+</body>
+</html>
